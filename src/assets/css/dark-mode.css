@@ -1,0 +1,37 @@
+/* Dark Mode Styles */
+.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.dark-mode #menu {
+  background-color: #333333;
+}
+
+.dark-mode #menu a {
+  color: #ffffff;
+}
+
+.dark-mode #menu a:hover {
+  color: #cccccc;
+}
+
+.dark-mode #main {
+  background-color: #2d2d2d;
+}
+
+.dark-mode h1, .dark-mode h2, .dark-mode h3, .dark-mode h4, .dark-mode h5, .dark-mode h6 {
+  color: #ffffff;
+}
+
+.dark-mode .dark-mode-btn {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.dark-mode .dark-mode-btn:hover {
+  background-color: #cccccc;
+}

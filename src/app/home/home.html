@@ -1,0 +1,83 @@
+<div id="wrapper">
+  <header id="header" class="alt">
+    <a href="#" routerLink="/" class="logo"><strong>Apply</strong> <span>Front-End Developer</span></a>
+    <nav>
+      <a href="#menu">Menu</a>
+    </nav>
+  </header>
+
+  <nav id="menu">
+    <ul class="links">
+      <li><a [routerLink]="['/']">Index</a></li>
+      <li><a [routerLink]="['/myinfo']">Personal Information</a></li>
+      <li><a [routerLink]="['/skill']">Front-End Skills</a></li>
+      <li><a [routerLink]="['/project']">Personal Project</a></li>
+      <li>
+        <button (click)="toggleDarkMode()" class="dark-mode-btn">
+                    {{ isDarkMode() ? 'Light' : 'Dark' }} Mode
+                </button>
+      </li>
+      <li>
+          <audio #audioPlayer controls loop autoplay>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+         </audio>
+        </li>
+    </ul>
+  </nav>
+
+  <section id="banner" class="major">
+    <div class="inner">
+      <header class="major">
+        <h1>My Name is SiYuan Cao, you can call me James.</h1>
+      </header>
+      <div class="content">
+        <p>This is my Resume</p>
+        <ul class="actions">
+          <li><a href="#one" class="button next scrolly">Let's begin</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div id="main">
+    <section id="one" class="tiles">
+      <article>
+        <span class="image">
+          <img src="assets/images/pic01.jpg" alt="" />
+        </span>
+        <header class="major">
+          <h3><a routerLink="/myinfo" class="link">Personal Information</a></h3>
+          <p>If we only meet for the first time in life</p>
+        </header>
+      </article>
+      <article>
+        <span class="image">
+          <img src="assets/images/pic02.jpg" alt="" />
+        </span>
+        <header class="major">
+          <h3><a routerLink="/skill" class="link">Front-End Skills</a></h3>
+          <p>The way ahead is long, I shall search high and low</p>
+        </header>
+      </article>
+      <article>
+        <span class="image">
+          <img src="assets/images/pic03.jpg" alt="" />
+        </span>
+        <header class="major">
+          <h3><a routerLink="/project" class="link">Personal Project</a></h3>
+          <p>But in the crowd once and again, I look for her in vain</p>
+        </header>
+      </article>
+      <article>
+        <span class="image">
+          <img src="assets/images/pic04.jpg" alt="" />
+        </span>
+        <header class="major">
+          <h3><a href="life.html" class="link">Life and Work</a></h3>
+          <p>Coming soon...</p>
+        </header>
+      </article>
+    </section>
+  </div>
+</div>
