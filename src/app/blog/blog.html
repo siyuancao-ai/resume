@@ -1,0 +1,82 @@
+<!-- Wrapper -->
+<div id="wrapper">
+
+    <!-- Header -->
+    <header id="header">
+        <a href="#" routerLink="/" class="logo"><strong>Blog</strong> <span>Posts</span></a>
+        <nav>
+            <a href="#menu">Menu</a>
+        </nav>
+    </header>
+
+    <!-- Menu -->
+    <nav id="menu">
+        <ul class="links">
+            <li><a href="#" routerLink="/">Index</a></li>
+            <li><a href="#" routerLink="/myinfo">Personal Information</a></li>
+            <li><a href="#" routerLink="/skill">Front-End Skills</a></li>
+            <li><a href="#" routerLink="/project">Personal Project</a></li>
+            <li><a href="#" routerLink="/blog" class="active">Blog</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main -->
+    <div id="main">
+
+        <!-- Blog Posts -->
+        <section class="posts">
+            <article *ngFor="let post of blogPosts">
+                <header>
+                    <h2><a [routerLink]="['/blog', post.id]">{{ post.title }}</a></h2>
+                    <p>{{ post.date }} | By {{ post.author }}</p>
+                </header>
+                <div class="content">
+                    <p>{{ post.content }}</p>
+                    <ul class="actions">
+                        <li><a [routerLink]="['/blog', post.id]" class="button">Read More</a></li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="inner">
+            <section>
+                <h2>Get in touch</h2>
+                <form method="post" action="#">
+                    <div class="fields">
+                        <div class="field half">
+                            <input type="text" name="name" id="name" placeholder="Name" />
+                        </div>
+                        <div class="field half">
+                            <input type="email" name="email" id="email" placeholder="Email" />
+                        </div>
+                        <div class="field">
+                            <textarea name="message" id="message" placeholder="Message"></textarea>
+                        </div>
+                    </div>
+                    <ul class="actions">
+                        <li><input type="submit" value="Send Message" class="primary" /></li>
+                        <li><input type="reset" value="Clear" /></li>
+                    </ul>
+                </form>
+            </section>
+            <section>
+                <h2>Follow</h2>
+                <ul class="icons">
+                    <li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+                    <li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+                    <li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
+                    <li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+                </ul>
+            </section>
+            <ul class="copyright">
+                <li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</div>
